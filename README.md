@@ -1,13 +1,13 @@
-# LU17 Inventory Starter
+# Inventory API Starter
 
-Start where LU16 ends: Spring Boot connects to PostgreSQL, and the inventory API reads and saves products. `Product` still stores `supplierId` as a `Long`. Add relationships, derived queries, pagination, and DTO changes during LU17.
+Spring Boot connects to PostgreSQL, and the inventory API reads and saves products. `Product` stores `supplierId` as a `Long`. Use this project as a starting point for adding relationships, filters, and pagination.
 
 ## Run in GitHub Codespaces
 
 1. On GitHub, select **Code → Codespaces → Create codespace on main**. Wait for the workspace setup and its Maven test to finish.
 2. In the workspace terminal, run `./mvnw spring-boot:run`.
 3. Open a second terminal and run `curl -i http://localhost:8080/api/products/2`. Expect `200` and a product named `Blue Ball Pen (box of 50)` with `supplierId: 1`.
-4. Edit the Java files as you follow LU17. Stop the app with Ctrl+C and rerun it after changes. PostgreSQL stays running and keeps your rows across app restarts.
+4. Edit the Java files in your workspace. Stop the app with Ctrl+C and rerun it after changes. PostgreSQL stays running and keeps your rows across app restarts.
 
 Codespaces requires a GitHub account and available usage quota. Keep the forwarded port private. The container supplies disposable development credentials and initializes six products. The test profile uses a separate `inventory_test` database.
 

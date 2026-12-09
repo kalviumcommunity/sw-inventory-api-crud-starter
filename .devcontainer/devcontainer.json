@@ -1,5 +1,5 @@
 {
-  "name": "LU17 Inventory Starter",
+  "name": "Inventory API Starter",
   "dockerComposeFile": "compose.yaml",
   "service": "app",
   "workspaceFolder": "/workspace",
