@@ -1,4 +1,4 @@
-# Inventory API Starter
+# Inventory API CRUD Starter
 
 Spring Boot connects to PostgreSQL, and the inventory API reads and saves products. `Product` stores `supplierId` as a `Long`. Use this project as a starting point for adding relationships, filters, and pagination.
 
@@ -7,8 +7,8 @@ Spring Boot connects to PostgreSQL, and the inventory API reads and saves produc
 If you do not already have the project files, clone the starter:
 
 ```sh
-git clone https://github.com/kalviumcommunity/inventory-api-starter.git
-cd inventory-api-starter
+git clone https://github.com/kalviumcommunity/sw-inventory-api-crud-starter.git
+cd sw-inventory-api-crud-starter
 ```
 
 Install Java 21 and PostgreSQL. Start PostgreSQL, then create two fresh databases owned by the role you will use for the app:
