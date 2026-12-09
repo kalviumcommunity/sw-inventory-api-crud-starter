@@ -1,0 +1,9 @@
+{
+  "name": "LU17 Inventory Starter",
+  "dockerComposeFile": "compose.yaml",
+  "service": "app",
+  "workspaceFolder": "/workspace",
+  "forwardPorts": [8080],
+  "portsAttributes": { "8080": { "label": "Inventory API", "onAutoForward": "notify" } },
+  "postCreateCommand": "./mvnw -B test"
+}
